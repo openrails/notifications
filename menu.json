@@ -192,7 +192,7 @@
                 }
             ]
         },
-       {
+        {
             "date": "2026-11-12",
             "title": "Cascais, Portugal route published",
             "itemList": [
@@ -223,7 +223,32 @@
                     "url": "https://github.com/cpvirtual/OR_CPV_Cascais"
                 }
             ]
-        }
+        },        
+        {
+            "date": "2026-11-30",
+            "title": "USA Long Island Railroad (LIRR)",
+            "itemList": [
+                {
+                    "$type": "ORTS.Heading, Menu",
+                    "label": "LIRR released as an auto-install route"
+                },
+                {
+                    "$type": "ORTS.Text, Menu",
+                    "label": "500 miles and custom scenery from period 1945-55"
+                },
+                {
+                    "$type": "ORTS.Text, Menu",
+                    "label": "With thanks to author Vince Cockeram for permission and to Eric and the ATracks team."
+                },
+                {
+                    "$type": "ORTS.Text, Menu",
+                    "label": "LIRR can be installed using Content > Auto Installed > Install."
+                },
+                {
+                    "url": "https://static.openrails.org/files/LIRR_ROUTE_DESCRIPTION.txt"
+                }
+            ]
+        }       
     ],
     "checkList": [
         {
